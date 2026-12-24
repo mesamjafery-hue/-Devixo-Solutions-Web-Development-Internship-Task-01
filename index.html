@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Meesam Abbas, Frontend / MERN Stack Developer based in Lahore, Pakistan: about, skills, education, projects and contact.">
+  <title>Meesam Abbas | Frontend / MERN Stack Developer</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="site-header">
+    <nav class="navbar container" id="main-nav" aria-label="Main navigation">
+      <a href="#top" class="logo" aria-label="Meesam Abbas, home">MA<span class="logo-dot" aria-hidden="true"></span></a>
+
+      <!-- Pure-CSS mobile menu: it opens when #main-nav is the page's URL target
+           and closes again as soon as any section link is followed -->
+      <a href="#main-nav" class="nav-toggle nav-open" aria-label="Open menu"><span></span></a>
+      <a href="#close-menu" class="nav-toggle nav-close" aria-label="Close menu"><span></span></a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="status-badge"><span class="status-dot"></span>Open to full-time roles &amp; freelance projects</p>
+          <p class="hero-greeting">Hi there, I'm</p>
+          <h1 class="hero-name">Meesam <span class="gradient-text">Abbas</span></h1>
+          <h2 class="hero-tagline">Frontend <span class="divider">/</span> MERN Stack Developer</h2>
+          <p class="hero-intro">
+            Software Engineering graduate building modern, responsive web applications
+            with React, Node.js, Express and MongoDB, turning ideas into working
+            products through clean code, careful UI and practical problem-solving.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://portfolio-site-meesam.vercel.app/assets/Meesam-Abbas-Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+              Download Resume
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-social social-links">
+              <a href="https://github.com/mesamjafery-hue" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/syed-meesam-abbas-a200b33a5/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+              </a>
+              <a href="mailto:mesam.jafery@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg>
+              </a>
+            </div>
+            <span class="hero-location">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Lahore, Pakistan
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-ring">
+            <img src="images/profile.webp" alt="Portrait of Meesam Abbas" width="340" height="340">
+          </div>
+          <span class="float-chip chip-1">React</span>
+          <span class="float-chip chip-2">Node.js</span>
+          <span class="float-chip chip-3">MongoDB</span>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Get to know me</p>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h3>I learn by building, and I'm always working on the next thing I don't yet know how to do.</h3>
+            <p>
+              I've completed my <strong>BS in Software Engineering at the University of
+              Management and Technology (UMT), Lahore</strong>. Most of what I build sits on
+              the MERN stack: React for the interface, Node.js and Express for REST APIs,
+              and MongoDB for data. When a project needs a relational model I reach for
+              PostgreSQL and SQL.
+            </p>
+            <p>
+              I recently completed an <strong>internship at Assort Tech</strong> (August to
+              December 2026). Before that, my Full Stack Developer internship at
+              <strong>U Devs</strong> showed me how
+              features move from idea to release inside an Agile team, using Git-based
+              workflows and sprint planning.
+            </p>
+
+            <ul class="stats">
+              <li><strong>10+</strong><span>Projects built</span></li>
+              <li><strong>2</strong><span>Internships</span></li>
+              <li><strong>BS</strong><span>Software Eng.</span></li>
+            </ul>
+          </div>
+
+          <div class="about-cards">
+            <article class="info-card reveal">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>
+              </div>
+              <div>
+                <h3>Academic Background</h3>
+                <p>BS Software Engineering, UMT Lahore (2021 – 2026). Final year project: AL MedCare, a healthcare platform.</p>
+              </div>
+            </article>
+            <article class="info-card reveal">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+              </div>
+              <div>
+                <h3>Career Interests</h3>
+                <p>Frontend engineering and full-stack MERN development. Open to full-time roles and freelance work.</p>
+              </div>
+            </article>
+            <article class="info-card reveal">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
+              </div>
+              <div>
+                <h3>What I Do</h3>
+                <p>Responsive React interfaces, REST APIs in Node.js and Express with authentication and Stripe, and MongoDB or PostgreSQL data models.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">What I work with</p>
+          <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal" style="--skill: #e34f26; --level: 90%;">
+            <div class="skill-top">
+              <div class="skill-icon">HTML</div>
+              <div>
+                <h3>HTML5</h3>
+                <p class="skill-desc">Semantic, accessible markup</p>
+              </div>
+            </div>
+            <div class="progress"><span></span></div>
+            <p class="skill-level"><span>Advanced</span><span>90%</span></p>
+          </article>
+
+          <article class="skill-card reveal" style="--skill: #2965f1; --level: 88%;">
+            <div class="skill-top">
+              <div class="skill-icon">CSS</div>
+              <div>
+                <h3>CSS3 &amp; Tailwind</h3>
+                <p class="skill-desc">Responsive, mobile-first layouts</p>
+              </div>
+            </div>
+            <div class="progress"><span></span></div>
+            <p class="skill-level"><span>Advanced</span><span>88%</span></p>
+          </article>
+
+          <article class="skill-card reveal" style="--skill: #f0db4f; --level: 85%;">
+            <div class="skill-top">
+              <div class="skill-icon">JS</div>
+              <div>
+                <h3>JavaScript</h3>
+                <p class="skill-desc">ES6+, DOM and async code</p>
+              </div>
+            </div>
+            <div class="progress"><span></span></div>
+            <p class="skill-level"><span>Advanced</span><span>85%</span></p>
+          </article>
+
+          <article class="skill-card reveal" style="--skill: #61dafb; --level: 85%;">
+            <div class="skill-top">
+              <div class="skill-icon">React</div>
+              <div>
+                <h3>React</h3>
+                <p class="skill-desc">Components, Router, Redux Toolkit</p>
+              </div>
+            </div>
+            <div class="progress"><span></span></div>
+            <p class="skill-level"><span>Advanced</span><span>85%</span></p>
+          </article>
+
+          <article class="skill-card reveal" style="--skill: #68a063; --level: 78%;">
+            <div class="skill-top">
+              <div class="skill-icon">Node</div>
+              <div>
+                <h3>Node.js &amp; Express</h3>
+                <p class="skill-desc">REST APIs, auth, Stripe</p>
+              </div>
+            </div>
+            <div class="progress"><span></span></div>
+            <p class="skill-level"><span>Proficient</span><span>78%</span></p>
+          </article>
+
+          <article class="skill-card reveal" style="--skill: #4db33d; --level: 78%;">
+            <div class="skill-top">
+              <div class="skill-icon">DB</div>
+              <div>
+                <h3>MongoDB</h3>
+                <p class="skill-desc">Mongoose models &amp; queries</p>
+              </div>
+            </div>
+            <div class="progress"><span></span></div>
+            <p class="skill-level"><span>Proficient</span><span>78%</span></p>
+          </article>
+
+          <article class="skill-card reveal" style="--skill: #6b9bd1; --level: 70%;">
+            <div class="skill-top">
+              <div class="skill-icon">SQL</div>
+              <div>
+                <h3>PostgreSQL</h3>
+                <p class="skill-desc">Relational schemas in SQL</p>
+              </div>
+            </div>
+            <div class="progress"><span></span></div>
+            <p class="skill-level"><span>Intermediate</span><span>70%</span></p>
+          </article>
+
+          <article class="skill-card reveal" style="--skill: #f1502f; --level: 82%;">
+            <div class="skill-top">
+              <div class="skill-icon">Git</div>
+              <div>
+                <h3>Git / GitHub</h3>
+                <p class="skill-desc">Branching &amp; team workflows</p>
+              </div>
+            </div>
+            <div class="progress"><span></span></div>
+            <p class="skill-level"><span>Proficient</span><span>82%</span></p>
+          </article>
+
+          <article class="skill-card reveal" style="--skill: #a78bfa; --level: 70%;">
+            <div class="skill-top">
+              <div class="skill-icon">Next</div>
+              <div>
+                <h3>Next.js</h3>
+                <p class="skill-desc">Routing &amp; server rendering</p>
+              </div>
+            </div>
+            <div class="progress"><span></span></div>
+            <p class="skill-level"><span>Intermediate</span><span>70%</span></p>
+          </article>
+        </div>
+
+        <ul class="tool-chips reveal" aria-label="Other tools and practices">
+          <li>Redux Toolkit</li>
+          <li>Context API</li>
+          <li>Bootstrap</li>
+          <li>Vite</li>
+          <li>JWT Auth</li>
+          <li>Stripe</li>
+          <li>REST APIs</li>
+          <li>Agile / Scrum</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section id="education" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">My journey</p>
+          <h2 class="section-title">Education &amp; <span class="gradient-text">Experience</span></h2>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item timeline-edu reveal">
+            <span class="timeline-date">2021 – 2026</span>
+            <h3>BS Software Engineering</h3>
+            <p class="timeline-institute">University of Management and Technology (UMT), Lahore</p>
+            <p>
+              Relevant areas: Web Application Development, Software Quality Assurance,
+              Database Systems, Project Management and Human Computer Interaction.
+              Final year project: <strong>AL MedCare</strong>, a healthcare platform for
+              appointments, consultations, prescription checks, medicine orders and delivery tracking.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Aug 2026 – Dec 2026</span>
+            <h3>Intern</h3>
+            <p class="timeline-institute">Assort Tech</p>
+            <p>Completed an internship from 24 August to 7 December 2026, building on my frontend and MERN stack experience.</p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Jan 2026 – Mar 2026</span>
+            <h3>Full Stack Developer Intern</h3>
+            <p class="timeline-institute">U Devs SMC Pvt Ltd · Remote</p>
+            <p>
+              Built responsive UI components with HTML, CSS, JavaScript and Bootstrap, added
+              navigation, filtering and form validation, and worked in Agile sprints.
+              Improved interface responsiveness by about 35% through mobile-first development.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Things I've built</p>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        </header>
+
+        <!-- Featured project 1: Nodaly -->
+        <article class="project-featured reveal">
+          <figure class="project-shot">
+            <img src="images/nodaly.jpg" width="1200" height="675" loading="lazy"
+                 alt="Nodaly dashboard showing active clients, treatment plan status and assessment scores">
+          </figure>
+          <div class="project-body">
+            <div class="project-intro">
+              <span class="project-kind">Full-stack app</span>
+              <h3>Nodaly</h3>
+              <p class="project-subtitle">Practice-management dashboard for therapists</p>
+              <p>
+                A workspace for therapists and clinical supervisors: client records, intake
+                requests, session notes, treatment plans, standardised assessments, risk
+                tracking and supervision hours, with Stripe subscriptions and admin approval
+                of new accounts.
+              </p>
+            </div>
+            <div class="project-details">
+            <ul class="feature-list">
+              <li>Client records with status, risk level and discharge workflow</li>
+              <li>PHQ-9 and GAD-7 assessments with safety flagging</li>
+              <li>Stripe subscriptions with webhook-driven billing</li>
+              <li>JWT auth with therapist, supervisor and admin roles</li>
+            </ul>
+            <ul class="tech-list">
+              <li>React</li><li>Tailwind CSS</li><li>Node.js</li><li>Express.js</li>
+              <li>MongoDB</li><li>JWT</li><li>Stripe</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/mesamjafery-hue" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
+            </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Featured project 2: SpendWise -->
+        <article class="project-featured reveal">
+          <figure class="project-shot">
+            <img src="images/spendwise.jpg" width="1504" height="940" loading="lazy"
+                 alt="SpendWise overview showing a household's spending against its monthly budget">
+          </figure>
+          <div class="project-body">
+            <div class="project-intro">
+              <span class="project-kind">Full-stack app</span>
+              <h3>SpendWise</h3>
+              <p class="project-subtitle">Multi-tenant expense &amp; budget tracker</p>
+              <p>
+                A shared money workspace for households and small teams: log expenses by
+                category, set monthly budgets and see spending against them at a glance,
+                with paid plans handled through Stripe.
+              </p>
+            </div>
+            <div class="project-details">
+              <ul class="feature-list">
+                <li>Separate workspaces, each with its own members and data</li>
+                <li>Overview of monthly spending against budget, with a spending chart</li>
+                <li>Searchable expense list with categories and quick add</li>
+                <li>Free and Pro plans with Stripe billing</li>
+              </ul>
+              <ul class="tech-list">
+                <li>React 18</li><li>Express 5</li><li>Node.js</li><li>MongoDB</li><li>Stripe</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/mesamjafery-hue" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="images/expense-tracker.jpg" width="1440" height="810" loading="lazy"
+                   alt="Expense Tracker dashboard with income, spending, balance and charts">
+            </div>
+            <div class="project-body">
+              <span class="project-kind">Full-stack app</span>
+              <h3>Expense Tracker</h3>
+              <p>A full-stack MERN app for tracking income and spending: a dashboard with this month's income, spending, balance and savings rate, monthly budgets per category, and yearly reports.</p>
+              <ul class="feature-list">
+                <li>Secure sign-in with a password or a one-time email code</li>
+                <li>Transactions with search, filters by type, category or date, and pagination</li>
+                <li>Category budgets with live progress, month by month</li>
+                <li>Yearly reports, plus light and dark themes</li>
+              </ul>
+              <ul class="tech-list">
+                <li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/mesamjafery-hue" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="images/self-app.jpg" width="1440" height="900" loading="lazy"
+                   alt="The Self App landing page hero with app-store buttons and phone mock-up">
+            </div>
+            <div class="project-body">
+              <span class="project-kind">Landing page</span>
+              <h3>The Self App</h3>
+              <p>A responsive marketing landing page for a mental-wellness app, built to explain the product and turn visitors into sign-ups.</p>
+              <ul class="feature-list">
+                <li>Hero with app-store download buttons and a phone mock-up</li>
+                <li>Features and a 4-step &ldquo;how it works&rdquo; section</li>
+                <li>Four-tier pricing table with a highlighted plan</li>
+                <li>Blog section, email sign-up call to action and full footer</li>
+              </ul>
+              <ul class="tech-list">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/mesamjafery-hue" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="projects-more reveal">
+          <a href="https://github.com/mesamjafery-hue" target="_blank" rel="noopener" class="btn btn-outline">
+            See more on GitHub
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Let's work together</p>
+          <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Hiring for a frontend or MERN role, or need a web app built?</h3>
+            <p>Whether you're hiring, have a project in mind, or just want to connect, I'm open to new opportunities.</p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></span>
+                <div><span class="contact-label">Email</span><a href="mailto:mesam.jafery@gmail.com">mesam.jafery@gmail.com</a></div>
+              </li>
+              <li>
+                <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                <div><span class="contact-label">Phone</span><a href="tel:+923156285902">+92 315 6285902</a></div>
+              </li>
+              <li>
+                <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+                <div><span class="contact-label">Location</span>Lahore, Pakistan</div>
+              </li>
+              <li>
+                <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+                <div><span class="contact-label">LinkedIn</span><a href="https://www.linkedin.com/in/syed-meesam-abbas-a200b33a5/" target="_blank" rel="noopener">Syed Meesam Abbas</a></div>
+              </li>
+            </ul>
+
+            <div class="social-links">
+              <a href="https://github.com/mesamjafery-hue" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/syed-meesam-abbas-a200b33a5/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+              </a>
+              <a href="mailto:mesam.jafery@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact form (UI only, no backend) -->
+          <form class="contact-form reveal" action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              Send Message
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="logo" aria-label="Meesam Abbas, home">MA<span class="logo-dot" aria-hidden="true"></span></a>
+        <p class="footer-name">Meesam Abbas</p>
+        <p>Frontend / MERN Stack Developer building digital experiences and real-world solutions.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-connect">
+        <h4>Connect</h4>
+        <a href="mailto:mesam.jafery@gmail.com" class="footer-email">mesam.jafery@gmail.com</a>
+        <div class="social-links">
+          <a href="https://github.com/mesamjafery-hue" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/syed-meesam-abbas-a200b33a5/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+          </a>
+          <a href="mailto:mesam.jafery@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Meesam Abbas. All rights reserved.</p>
+      <p>Designed &amp; built with HTML5 and CSS3.</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <a href="#top" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+</body>
+</html>
