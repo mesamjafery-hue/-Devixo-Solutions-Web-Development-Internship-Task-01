@@ -6,7 +6,7 @@ A modern, fully responsive personal portfolio website built with plain **HTML5**
 
 ## Repository
 
-https://github.com/mesamjafery-hue/personal-portfolio
+https://github.com/mesamjafery-hue/-Devixo-Solutions-Web-Development-Internship-Task-01
 
 ## Description
 
